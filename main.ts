@@ -19,6 +19,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not a joke.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief demands the clock's own voice: first person, not a description.
+if (!/\b(I|My|We're)\b/.test(ENTRY)) {
+  throw new Error("entry should be spoken by the clock in first person");
+}
 if (!/snooze/i.test(ENTRY)) {
   // The brief demands the clock's own excuse: it must sound like the clock.
   throw new Error("entry should read as the alarm clock's own excuse");
