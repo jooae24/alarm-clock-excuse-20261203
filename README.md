@@ -12,6 +12,8 @@ The program validates the line against the 100-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (clock's own voice, joke lands on first read, fresh take on snooze material, punch inside the cap). The dreams-bribed-me variant ("I tried to wake you, but your dreams bribed me with a lie-in") lost on personality — the clock sounds like a narrator — and the five-star-dreams variant was too wordy for the cap; the eloped-with-the-snooze-button line won on voice and a clean three-beat landing.
 
+A second pass added a first-person voice guard to main.ts so the line stays the clock's own excuse.
+
 ## Run it
 
 ```sh
